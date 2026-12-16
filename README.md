@@ -19,7 +19,11 @@ Python 3.9 veya üzeri gerekir.
 pip install -r requirements.txt
 ```
 
-Videoların ses ve görüntü parçalarını birleştirmek için [ffmpeg](https://ffmpeg.org/download.html) kurulu ve `PATH` içinde olmalıdır.
+Videoların ses ve görüntü parçalarını birleştirmek için [ffmpeg](https://ffmpeg.org/download.html) kurulu ve `PATH` içinde olmalıdır. Kurulumu şu komutla kontrol edebilirsiniz:
+
+```powershell
+ffmpeg -version
+```
 
 ## Erişim token'ı (ACCESS_TOKEN)
 
